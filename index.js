@@ -11,4 +11,9 @@ app.get('/', (req, res) => {
   res.render('index', {haikus: haikus});
 });
 
-app.listen(port);
+// Only listen when run directly, so benchmarks can import the app.
+if (require.main === module) {
+  app.listen(port);
+}
+
+module.exports = app;
