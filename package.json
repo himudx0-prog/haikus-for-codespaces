@@ -7,7 +7,8 @@
     "author": "Microsoft",
     "scripts": {
         "start": "node index.js",
-        "dev": "nodemon"
+        "dev": "nodemon",
+        "bench": "vitest bench --run"
     },
     "dependencies": {
         "ejs": "^3.0.1",
@@ -15,7 +16,10 @@
         "nodemon": "^2.0.2"
     },
     "devDependencies": {
+        "@codspeed/vitest-plugin": "^6.1.1",
         "gulp": "^4.0.2",
-        "gulp-imagemin": "^7.1.0"
+        "gulp-imagemin": "^7.1.0",
+        "light-my-request": "^6.8.1",
+        "vitest": "^5.1.2"
     }
 }
